@@ -2,11 +2,12 @@
 
 require('./PropertyConstant.php');
 
-use Pbo\Marketplace\Jasa;
 use Pbo\Marketplace\produk;
 
 // object
-$produk = new Jasa ();
+$produk = new class {
+        use produk;
+};
 
 $produk -> setKode('P0001')
         -> setNama('Laptop')
